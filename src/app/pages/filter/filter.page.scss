@@ -1,0 +1,36 @@
+/* Header */
+.filter-header {
+  background: #d4af37;
+}
+
+.close-icon {
+  font-size: 26px;
+  font-weight: bold;
+  color: black;
+}
+
+/* Input Box */
+.input-box {
+  border: 1px solid black;
+  border-radius: 8px;
+  padding: 0px 10px;
+  background: #fff;
+}
+
+.box-icon {
+  font-size: 22px;
+  margin-right: 8px;
+  color: #333;
+}
+
+/* Button Styles */
+.btn {
+  background: #d4af37;
+  border: 1px solid black;
+  font-weight: 600;
+}
+
+/* Hide date icon (as requested earlier) */
+.no-date-icon::-webkit-calendar-picker-indicator {
+  display: none;
+}

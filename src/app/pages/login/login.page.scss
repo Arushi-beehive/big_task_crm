@@ -1,0 +1,47 @@
+.otp-container {
+  --background: #fff;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.logo {
+  width: auto;
+  height: 80px;
+}
+
+.buttons{
+  border: 1px solid black;
+  border-radius: 6px;
+  font-weight: 600;
+  width: 120px;
+}
+
+.company-logo {
+  width: 100px;
+}
+
+.text-danger {
+  font-size: 0.85rem;
+}
+
+.center-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;  
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+}
+
+a.text-warning, .text-color {
+  color: #DFBC5C !important;
+}
+ .login-form{
+  text-align: left;
+  .form-control ,  .input-group-text{
+    border-color:  #333;
+  }
+  .input-group-text{
+ background-color: #ecebeb;
+  }
+ }

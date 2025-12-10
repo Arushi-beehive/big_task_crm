@@ -1,0 +1,99 @@
+<ion-content class="page-bg-container">
+
+  <!-- HEADER -->
+   <div class="header-container">
+    <ion-toolbar color="primary" class="shadow-sm rounded-bottom">
+      <ion-grid>
+        <ion-row class="ion-align-items-center ion-justify-content-between">
+          <ion-col size="auto">
+            <div class="d-flex ion-align-items-center ion-justify-content-start">
+                <ion-img src="assets/Logo_only.png" alt="Logo" class="logo-sm" />
+              <ion-title size="small" class="m-0 fw-bold" (click)="user()">
+                Hi Chittaranjan!
+              </ion-title>
+            </div>
+          </ion-col>
+          
+          <ion-col size="auto">
+            <div class="d-flex ion-align-items-center ion-justify-content-end gap-3">
+                <ion-icon slot="icon-only"  name="globe-outline"></ion-icon>
+                <ion-icon slot="icon-only" name="funnel-outline" (click)="filter()"></ion-icon>
+                <ion-icon slot="icon-only" name="notifications-outline"></ion-icon>
+                <ion-icon slot="icon-only" name="log-out-outline" (click)="logout()"></ion-icon>
+            </div>
+          </ion-col>
+        </ion-row>
+      </ion-grid>
+    </ion-toolbar>
+  </div>
+
+  <!-- FILE UPLOAD CARD -->
+  <ion-card class="upload-card mx-3 mt-3 p-4">
+
+    <div class="text-center">
+      <ion-button>
+        <ion-icon name="cloud-upload-outline"  class="me-2"></ion-icon>Browse File
+      </ion-button>
+<br>
+      <ion-text class="mt-2 small">Choose a file or document<br>JPEG, PNG, PDF or Excel upto 10 MB</ion-text>
+<br>
+      <ion-text class="fw-bold my-2">OR</ion-text>
+
+      <!-- TEXT AREA -->
+      <ion-item class=" p-2">
+        <ion-textarea class="form-control" rows="3" placeholder="Enter Data in text format (Max 1000 char)"></ion-textarea>
+      </ion-item>
+
+      <ion-item lines="none" class="enter-icon">
+       <ion-icon name="log-in-outline"></ion-icon>
+      </ion-item>
+    </div>
+  </ion-card>
+
+  <!-- FILE PREVIEW -->
+  <!-- <div class="file-preview mx-3 mt-3 p-3">
+    <div class="d-flex align-items-center justify-content-between">
+      <div class="d-flex gap-2 align-items-center">
+        <i class="bi bi-file-earmark-pdf pdf-icon"></i>
+        <div>
+          <div class="fw-bold">Monitoring.pdf</div>
+          <small>1.32 MB</small>
+        </div>
+      </div>
+      <i class="bi bi-x-circle fs-5 text-danger"></i>
+    </div>
+
+    <div class="progress mt-2">
+      <div class="progress-bar" style="width: 60%"></div>
+    </div>
+  </div> -->
+
+  <!-- TABLE PREVIEW -->
+  <div class="mx-3 mt-3">
+    <h6 class="fw-bold mb-2">Data preview</h6>
+
+    <table class="table table-bordered preview-table">
+      <thead class="table-warning">
+        <tr>
+          <th>Name</th>
+          <th>Phone</th>
+          <th>Email</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- BUTTONS -->
+  <div class=" mx-3 d-flex gap-3 mt-3">
+        <button type="submit" class="btn fw-bold border-dark">Submit</button>
+        <button type="button" class="btn fw-bold border-dark">Reset</button>
+      </div>
+
+</ion-content>

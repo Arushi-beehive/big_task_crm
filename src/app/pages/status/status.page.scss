@@ -1,0 +1,66 @@
+/* Header */
+.header-bar {
+  background: #d4af37;
+}
+.close-icon {
+  font-size: 26px;
+  color: black;
+}
+
+/* Detail Box */
+.detail-box {
+  border: 1px solid black;
+  border-radius: 10px;
+}
+.detail-icon {
+  font-size: 20px;
+  margin-right: 8px;
+}
+
+/* Select */
+.custom-select {
+  border: 1px solid black !important;
+  border-radius: 8px !important;
+  width: 50%;
+  height: 5px;
+  --placeholder-color: black;
+}
+
+/* Call & WhatsApp Icons */
+.call-icon, .whatsapp-icon {
+  font-size: 32px;
+  color: black;
+}
+
+/* Input box */
+.earning-input {
+  border: 1px solid black;
+  border-radius: 6px;
+  width: 90%;
+}
+
+/* Remark box */
+.remark-box {
+  border: 1px solid black;
+  border-radius: 10px;
+  width: 90%;
+}
+.remark-text {
+  border: none;
+  resize: none;
+  outline: none;
+  font-size: 14px;
+}
+.mic-icon {
+  font-size: 26px;
+  color: black;
+}
+
+/* Buttons */
+.btn {
+  background: #d4af37;
+  border: 1px solid black;
+  padding: 6px 20px;
+  font-weight: 600;
+  border-radius: 6px;
+}

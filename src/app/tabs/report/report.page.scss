@@ -1,0 +1,67 @@
+.logo-sm {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+.report-container {
+  background: #fffdf5;
+}
+
+/* Header */
+.header {
+  background: #d9b421;
+}
+
+.header-icon {
+  font-size: 22px;
+  color: #000;
+}
+
+/* Input Boxes */
+.input-box {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #000;
+  border-radius: 8px;
+  padding: 0px 14px 0px 40px;
+  display: flex;
+  align-items: center;
+}
+.no-date-icon::-webkit-calendar-picker-indicator {
+  display: none;
+}
+.no-date-icon {
+  appearance: none;
+  -moz-appearance: none;
+}
+
+
+.input-icon {
+  position: absolute;
+  left: 12px;
+  font-size: 20px;
+  color: #444;
+}
+
+.dropdown-arrow {
+  position: absolute;
+  right: 12px;
+  font-size: 14px;
+  color: #444;
+}
+
+input,
+select {
+  font-size: 15px;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Buttons */
+.btn {
+ background: #d9b421;
+  border-radius: 8px;
+  padding: 6px 20px;
+}
+

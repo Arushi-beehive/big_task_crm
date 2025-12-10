@@ -1,0 +1,7 @@
+{
+  "name": "CRM_BigTask_Latest",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

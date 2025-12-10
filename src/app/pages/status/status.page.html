@@ -1,0 +1,94 @@
+<ion-content class="px-3">
+
+  <!-- Header Section -->
+  <div class="header-bar d-flex justify-content-between align-items-center px-3 py-1">
+    <div class="fw-semibold">Submit status for Lead ID 742</div>
+    <i class="bi bi-x close-icon"></i>
+  </div>
+
+  <!-- Lead Title -->
+  <div class="fw-bold mx-3 mt-3 mb-2">Lead ID # 742</div>
+
+  <!-- DETAILS BOX -->
+  <div class="detail-box mx-3 p-1">
+
+    <div class="row gy-2">
+
+      <div class="col-12 d-flex">
+        <i class="bi bi-calendar-date detail-icon"></i>
+        <span>Date &nbsp; : &nbsp; Sep 20, 2025</span>
+      </div>
+
+      <div class="col-12 d-flex">
+        <i class="bi bi-person detail-icon"></i>
+        <span>Customer &nbsp; : &nbsp; Rupesh Nag</span>
+      </div>
+
+      <div class="col-12 d-flex">
+        <i class="bi bi-geo-alt detail-icon"></i>
+        <span>Location &nbsp; : &nbsp; Gurugram</span>
+      </div>
+
+      <div class="col-12 d-flex">
+       <i class="bi bi-gear detail-icon"></i>
+        <span>Lead For &nbsp; : &nbsp; Sale</span>
+      </div>
+
+      <div class="col-12 d-flex">
+       <i class="bi bi-info-circle detail-icon"></i>
+        <span>Property Type &nbsp; : &nbsp; Apartment</span>
+      </div>
+
+      <div class="col-12 ms-4">Inventory &nbsp; : &nbsp; 1 BHK</div>
+      <div class="col-12 ms-4">Size &nbsp; : &nbsp; 900 Sq. ft.</div>
+      <div class="col-12 ms-4">Budget Range &nbsp; : &nbsp; 50 - 60 L</div>
+      <div class="col-12 ms-4">Location Pref &nbsp; : &nbsp; Kamothe, Navi Mumbai</div>
+      <div class="col-12 ms-4">Amenities &nbsp; : &nbsp; Park Facing, Club</div>
+      <div class="col-12 ms-4">Status &nbsp; : &nbsp; Follow Up</div>
+
+    </div>
+  </div>
+
+  <div class="d-flex mx-3 justify-content-between  align-items-center">
+  <!-- STATUS DROPDOWN -->
+  <ion-select interface="popover" placeholder="Converted" class="custom-select px-1 mt-3">
+    <ion-select-option value="Converted">Converted</ion-select-option>
+    <ion-select-option value="Follow Up">Follow Up</ion-select-option>
+    <ion-select-option value="Not Interested">Not Interested</ion-select-option>
+  </ion-select>
+
+  <!-- CALL + WHATSAPP -->
+  <div class="d-flex justify-content-start align-items-center mt-3 gap-4">
+    <div class="text-center">
+      <i class="bi bi-telephone-fill call-icon"></i>
+      <div class="small">Call</div>
+    </div>
+
+    <div class="text-center">
+      <i class="bi bi-whatsapp whatsapp-icon"></i>
+      <div class="small">WhatsApp</div>
+    </div>
+  </div>
+</div>
+
+  <!-- EARNING INPUT -->
+  <input class="form-control earning-input mx-3 mt-3" placeholder="Earning i.e. 100000" />
+
+  <!-- REMARK BOX -->
+  <div class="remark-box mx-3 mt-3 p-2 d-flex justify-content-between align-items-center">
+  
+  <i class="bi bi-bookmark bookmark-icon mb-3 me-2"></i>
+
+  <textarea class="remark-text flex-grow-1" rows="2" placeholder="Remark"></textarea>
+
+  <i class="bi bi-mic mic-icon ms-2"></i>
+
+</div>
+
+  <!-- BUTTONS -->
+  <div class="d-flex gap-2 mx-3 mt-4">
+    <button class="btn">Submit</button>
+    <button class="btn" (click)="back()">Back</button>
+  </div>
+
+</ion-content>

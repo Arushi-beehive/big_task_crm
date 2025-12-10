@@ -1,0 +1,76 @@
+<ion-content>
+
+  <!-- Header -->
+   <div class="d-flex justify-content-between align-items-center header p-2 shadow-sm rounded-bottom">
+    <div class="d-flex align-items-center gap-2">
+      <img src="assets/Logo_only.png" alt="Logo" class="logo-sm shadow-sm" />
+      <h6 class="m-0 fw-bold">Hi Chittaranjan!</h6>
+    </div>
+    <div class="d-flex align-items-center gap-3">
+      <i class="bi bi-funnel fs-5" (click)="filter()"></i>
+      <i class="bi bi-bell fs-5"></i>
+      <i class="bi bi-box-arrow-right fs-5" (click)="logout()"></i>
+    </div>
+  </div>
+
+  <!-- User Info Section -->
+  <div class="px-3 mt-3 small">
+    <p>No of User Left : 1</p>
+    <p>User Type : Administrator</p>
+    <p>Mobile No : 9871757006</p>
+  </div>
+
+  <!-- Form Section -->
+  <div class="px-3">
+    <div class="input-box d-flex align-items-center">
+      <i class="bi bi-person box-icon"></i>
+      <input type="text" placeholder="User Name" class="form-control border-0 shadow-none">
+    </div>
+
+    <div class="input-box d-flex align-items-center mt-2">
+     <i class="bi bi-telephone box-icon"></i>
+      <input type="text" placeholder="Mobile No" class="form-control border-0 shadow-none">
+    </div>
+
+    <button class="btn link-btn mt-3">Link User</button>
+  </div>
+
+  <!-- User Table -->
+  <div class="px-3 mt-4">
+    <table class="table table-bordered user-table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Phone</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Shilpa</td>
+          <td>7898989898</td>
+          <td class="text-center d-flex gap-2">
+            <i class="bi bi-pencil"></i>
+           <i class="bi bi-trash3-fill"></i>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Apoorva</td>
+          <td>9898979879</td>
+          <td class="d-flex gap-2 text-center">
+            <i class="bi bi-pencil"></i>
+           <i class="bi bi-trash3-fill"></i>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Back Arrow -->
+  <div class="mx-3 mt-3">
+    <button class="btn link-btn mt-3">Back</button>
+  </div>
+
+</ion-content>

@@ -1,0 +1,76 @@
+<ion-content class="page-container">
+  <!-- 🔝 Header -->
+  <ion-header class="ion-no-border">
+    <ion-toolbar color="primary">
+      <ion-buttons slot="start" class="ion-padding-start">
+        <ion-img src="assets/Logo_only.png" alt="Logo" class="logo-sm" />
+        <ion-title class="fw-bold" size="small">Hi there!</ion-title>
+      </ion-buttons>
+
+      <ion-buttons slot="end" class="ion-padding-end">
+        <ion-icon name="globe-outline" class="fs-5"></ion-icon>
+      </ion-buttons>
+    </ion-toolbar>
+  </ion-header>
+
+  <!-- Form Card -->
+  <ion-list class="form-wrapper m-4">
+    <form [formGroup]="userForm" (ngSubmit)="onSubmit()">
+
+      <ion-item class="mb-3 input-group"  lines="none">
+        <span class="input-group-text gap-2"><ion-icon name="business-outline"></ion-icon></span>
+        <ion-input type="text" formControlName="realEstate" placeholder="Real Estate" class="form-control"/>
+      </ion-item>
+
+      <ion-item class="mb-3 input-group"  lines="none">
+        <span class="input-group-text"><ion-icon name="person-outline"></ion-icon></span>
+        <ion-input type="text" formControlName="name" placeholder="Name" class="form-control" />
+      </ion-item>
+
+      <ion-item class="mb-3 input-group"  lines="none">
+        <span class="input-group-text"><ion-icon name="call-outline"></ion-icon></span>
+        <ion-input type="text" formControlName="phone" placeholder="Phone Number" class="form-control" />
+      </ion-item>
+
+      <ion-item class="mb-3 input-group"  lines="none">
+        <span class="input-group-text"><ion-icon name="mail-outline"></ion-icon></span>
+        <ion-input type="email" formControlName="email" placeholder="Email Id" class="form-control" />
+      </ion-item>
+
+      <ion-item class="mb-3 input-group"  lines="none">
+        <span class="input-group-text"><ion-icon name="location-outline"></ion-icon></span>
+        <ion-input type="text" formControlName="address" placeholder="Address" class="form-control" />
+      </ion-item>
+
+ <div class="select-wrapper mb-3 mx-3">
+  <!-- <ion-icon name="flag-outline" class="select-icon"></ion-icon> -->
+  <ion-select 
+    formControlName="country" 
+    class="right-arrow-select"
+    placeholder="Select Country">
+    <ion-select-option value="us">
+      <ion-icon name="flag" slot="start"></ion-icon>
+      United States
+    </ion-select-option>
+    <ion-select-option value="uk">
+      <ion-icon name="flag" slot="start"></ion-icon>
+      United Kingdom
+    </ion-select-option>
+  </ion-select>
+</div>
+  <div class="select-wrapper mb-3 mx-3">
+      <ion-select type="text" class="right-arrow-select" formControlName="state" placeholder="State"/>
+      </div>
+      <div class="select-wrapper mb-3 mx-3">
+      <ion-select type="text" class="right-arrow-select" formControlName="city" placeholder="City"/>
+      </div>
+
+      <!-- Buttons -->
+      <div class="d-flex gap-2">
+        <ion-button type="submit">Submit</ion-button>
+        <ion-button type="button">Cancel</ion-button>
+      </div>
+
+    </form>
+  </ion-list>
+</ion-content>

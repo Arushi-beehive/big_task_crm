@@ -1,0 +1,59 @@
+
+/* Header */
+.header {
+  background: #d9b421;
+}
+.logo-sm {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+.header-icon {
+  font-size: 22px;
+  color: #000;
+}
+
+/* Card style */
+.card-box {
+  border: 2px solid #000;
+  border-radius: 10px;
+  background: #fff;
+}
+
+/* Weekly */
+.weekly-box {
+  background: #c7c7c7 !important;
+  font-weight: bold;
+}
+
+/* Plan Boxes */
+.plan-box {
+  background: #f0d88a;
+}
+
+.plan-box.quarterly {
+  background: #dbbf68;
+}
+
+.plan-box.yearly {
+  background: #d4b464;
+}
+
+/* Input styles */
+.user-input {
+  max-width: 150px;
+  border: 1px solid #000;
+  background: #fff;
+}
+
+.note {
+  font-size: 12px;
+  color: #444;
+}
+
+/* radio alignment */
+input[type="radio"] {
+  width: 18px;
+  height: 18px;
+}

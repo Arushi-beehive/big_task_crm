@@ -1,0 +1,143 @@
+<!-- Angular + Ionic + Bootstrap Dashboard Layout -->
+<ion-content class="p-3" style="--background:#ffffff;">
+
+  <!-- HEADER CARD -->
+   <div class="d-flex justify-content-between align-items-center header p-2 shadow-sm rounded-bottom">
+    <div class="d-flex align-items-center gap-2">
+      <img src="assets/Logo_only.png" alt="Logo" class="logo-sm shadow-sm" />
+      <h6 class="m-0 fw-bold" (click)="user()">Hi Chittaranjan!</h6>
+    </div>
+    <div class="d-flex align-items-center gap-3">
+      <i class="bi bi-globe fs-5"></i>
+   <i class="bi bi-funnel fs-5" (click)="filter()"></i>
+      <i class="bi bi-bell fs-5"></i>
+       <i class="bi bi-box-arrow-right fs-5" (click)="logout()"></i>
+    </div>
+  </div>
+
+
+  <!-- FILTERS -->
+  <div class="d-flex justify-content-between mx-3 my-3">
+    <select class="form-select w-50 me-2">
+      <option>Filter</option>
+    </select>
+    <select class="form-select w-50">
+      <option>Period</option>
+    </select>
+  </div>
+
+  <!-- LEAD STATS -->
+ <div class="row gy-2 mx-3 mb-3 stats-box" (click)="leadDetail()">
+
+  <div class="col-6 d-flex justify-content-between">
+    <span>Total Lead</span>
+    <span>1000</span>
+  </div>
+
+  <div class="col-6 d-flex justify-content-between">
+    <span>Converted</span>
+    <span>50</span>
+  </div>
+
+  <div class="col-6 d-flex justify-content-between">
+    <span>New</span>
+    <span>500</span>
+  </div>
+
+  <div class="col-6 d-flex justify-content-between">
+    <span>Lost</span>
+    <span>400</span>
+  </div>
+
+  <div class="col-6 d-flex justify-content-between">
+    <span>Contacted</span>
+    <span>300</span>
+  </div>
+
+  <div class="col-6 d-flex justify-content-between">
+    <span>Follow up</span>
+    <span>20</span>
+  </div>
+
+</div>
+
+
+  <!-- TREND BAR SECTION -->
+  <h6 class="fw-bold mt-3 mx-3">Trend</h6>
+  <div class="p-3 rounded shadow-sm mx-3" style="background:#111; color:#fff;">
+
+    <!-- Item -->
+    <div class="d-flex align-items-center mx-3 mb-2">
+      <span class="me-2" style="width:90px;">New</span>
+      <div class="progress flex-grow-1 me-2" style="height:9px;">
+        <div class="progress-bar" style="width:85%; background:#d9c27a;"></div>
+      </div>
+      <span>3,200</span>
+    </div>
+
+    <div class="d-flex align-items-center mx-3 mb-2">
+      <span class="me-2" style="width:90px;">Contacted</span>
+      <div class="progress flex-grow-1 me-2" style="height:9px;">
+        <div class="progress-bar" style="width:76%; background:#d9c27a;"></div>
+      </div>
+      <span>25</span>
+    </div>
+
+    <div class="d-flex align-items-center mx-3 mb-2">
+      <span class="me-2" style="width:90px;">Qualified</span>
+      <div class="progress flex-grow-1 me-2" style="height:9px;">
+        <div class="progress-bar" style="width:49%; background:#d9c27a;"></div>
+      </div>
+      <span>19</span>
+    </div>
+
+    <div class="d-flex align-items-center mx-3 mb-2">
+      <span class="me-2" style="width:90px;">Proposal Sent</span>
+      <div class="progress flex-grow-1 me-2" style="height:9px;">
+        <div class="progress-bar" style="width:53%; background:#d9c27a;"></div>
+      </div>
+      <span>20</span>
+    </div>
+
+    <div class="d-flex align-items-center mx-3 mb-2">
+      <span class="me-2" style="width:90px;">Closed Won</span>
+      <div class="progress flex-grow-1 me-2" style="height:9px;">
+        <div class="progress-bar" style="width:36%; background:#d9c27a;"></div>
+      </div>
+      <span>19</span>
+    </div>
+
+  </div>
+
+  <!-- FOLLOW-UP -->
+  <h6 class="fw-bold mx-3 mt-4">Follow-up</h6>
+
+  <div class="d-flex align-items-center mx-3 justify-content-between">
+    <button class="btn btn-dark px-1 py-0">&#8249;</button>
+
+    <div class="d-flex gap-2 flex-grow-1 justify-content-center">
+      <div class="card p-2 text-center" style="width:65px; background:#f3e6c5; border-radius:10px;">
+        <div class="fs-7">4 Nov'25</div>
+        <strong>5</strong>
+      </div>
+
+      <div class="card p-2 text-center" style="width:65px; background:#f3e6c5; border-radius:10px;">
+        <div class="fs-7">5 Nov'25</div>
+        <strong>0</strong>
+      </div>
+
+      <div class="card py-2 text-center" style="width:65px; background:#f3e6c5; border-radius:10px;">
+        <div class="fs-7">6 Nov'25</div>
+        <strong>7</strong>
+      </div>
+
+      <div class="card py-2 text-center" style="width:65px; background:#f3e6c5; border-radius:10px;">
+        <div class="fs-7">7 Nov'25</div>
+        <strong>10</strong>
+      </div>
+    </div>
+
+    <button class="btn btn-dark py-0 px-1">&#8250;</button>
+  </div>
+
+</ion-content>

@@ -1,0 +1,73 @@
+<ion-content class="page-container">
+ <div class="container vh-100 d-flex flex-column justify-content-between py-4">
+
+  <!-- 🌟 Logo and Title -->
+  <div class="text-center mt-4">
+    <ion-img src="assets/Logo_only.png" alt="Logo" class="logo mb-3" />
+    <h2 class="fw-bold mb-2">BigTaskCRM</h2>
+  </div>
+
+  <!-- 🌐 Language Icon -->
+  <div class="language-icon position-absolute top-0 end-0 m-3">
+    <ion-icon  class="fs-2" name="globe-outline"></ion-icon>
+  </div>
+
+  <!-- 📱 Mobile Input Section -->
+  <form [formGroup]="loginForm" class="mx-3 login-form" (ngSubmit)="sendOtp()">
+
+    <div class="input-group mb-2">
+      <span class="input-group-text fw-semibold">+91</span>
+      <ion-input
+        type="tel"
+        class="form-control fw-semibold"
+        formControlName="mobileNumber"
+        placeholder="Enter Mobile No"
+        maxlength="10"
+      />
+      <button type="button" class="input-group-text" (click)="clearNumber()">
+        <ion-icon name="close-outline"></ion-icon>
+      </button>
+    </div>
+
+    <!-- ❗ Error Message -->
+   @if (mobileNumber?.invalid && mobileNumber?.touched) {
+  <ion-item lines="none" class="text-danger small mb-2">
+    Please enter a valid 10-digit mobile number.
+  </ion-item>
+}
+    <ion-item lines="none" class="small text-muted mb-2">
+      We'll send you an OTP on your WhatsApp to confirm your mobile number.
+    </ion-item>
+
+    <ion-button type="submit" class="buttons fs-medium no-padding" >
+      Send OTP
+    </ion-button>
+
+    <ion-item lines="none" class="small mt-2">
+      Having trouble logging in?
+      <ion-text lines="none" class="fw-bold ms-2" color="primary">Get Help</ion-text>
+    </ion-item>
+  </form>
+  <div class="center-box">
+    <ion-item lines="none" class="small mb-1">A Product of</ion-item>
+    <ion-img src="assets/beehivelogo.png" alt="Beehive Infotech" class="company-logo mb-1" />
+    </div>
+  <!-- 🏢 Footer -->
+
+  <!-- <ion-row class="justify-content-between">
+  <ion-col size="auto">
+    <ion-text color="medium">Demo</ion-text>
+  </ion-col>
+
+  <ion-col size="auto">
+    <ion-text color="medium">Privacy Policy</ion-text>
+  </ion-col>
+
+  <ion-col size="auto">
+    <ion-text color="medium">Terms & Conditions</ion-text>
+  </ion-col>
+</ion-row> -->
+
+</div>
+
+</ion-content>

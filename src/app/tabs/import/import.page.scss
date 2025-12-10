@@ -1,0 +1,65 @@
+.page-bg {
+  background: #fffdf5;
+  font-family: 'Inter', sans-serif;
+}
+
+/* HEADER */
+.header {
+  background: #d9b421;
+}
+.logo-sm {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* UPLOAD CARD */
+.upload-card {
+  border: 2px solid #c9ab2b;
+  border-radius: 12px;
+  background: white;
+}
+
+// .text-area-box {
+//   border: 1px solid #d4d4d4;
+//   border-radius: 10px;
+//   position: relative;
+// }
+
+.enter-icon {
+  position: absolute;
+  right: 25px;
+  margin-top: -35px;
+  font-size: 22px;
+  color: #444;
+}
+
+/* FILE PREVIEW */
+.file-preview {
+  border: 1px solid #f0e0a3;
+  border-radius: 12px;
+  background: white;
+}
+
+.pdf-icon {
+  color: #d9534f;
+  font-size: 30px;
+}
+
+/* TABLE */
+.preview-table th,
+.preview-table td {
+  text-align: center;
+  height: 45px;
+}
+
+.preview-table thead {
+  background: #e5c76b !important;
+}
+.btn {
+ background: #d9b421;
+  border-radius: 8px;
+  padding: 6px 20px;
+}
+

@@ -1,0 +1,70 @@
+.logo-sm {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.header {
+  background: #d9b421;
+}
+/* Header */
+.header-bar {
+  background: #d4af37;
+  border-bottom: 3px solid black;
+}
+
+.icon-lg {
+  font-size: 28px;
+}
+
+.icon-md {
+  font-size: 22px;
+  margin-left: 12px;
+}
+
+/* Input Boxes */
+.input-box {
+  border: 1px solid black;
+  border-radius: 6px;
+  padding: 6px;
+  background: #fff;
+}
+
+.box-icon {
+  font-size: 22px;
+  margin-right: 8px;
+  color: #555;
+}
+
+.link-btn {
+  background: #d4af37;
+  border: 1px solid black;
+  font-weight: 600;
+}
+
+/* Table */
+.user-table th {
+  background: #e9d293;
+  font-weight: 600;
+}
+
+.user-table td {
+  vertical-align: middle;
+}
+
+.delete-icon {
+  font-size: 22px;
+  color: black;
+}
+
+.edit-icon {
+  font-size: 22px;
+  color: black;
+}
+
+/* Back button */
+.back-icon {
+  font-size: 26px;
+  color: #d4af37;
+}
