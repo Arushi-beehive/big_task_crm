@@ -1,36 +1,33 @@
-<ion-content class="page-bg-container">
-
   <!-- HEADER -->
-   <div class="header-container">
     <ion-toolbar color="primary" class="shadow-sm rounded-bottom">
-      <ion-grid>
+      <ion-grid class="">
         <ion-row class="ion-align-items-center ion-justify-content-between">
           <ion-col size="auto">
-            <div class="d-flex ion-align-items-center ion-justify-content-start">
+            <ion-item lines="none" class="d-flex ion-align-items-center ion-justify-content-start">
                 <ion-img src="assets/Logo_only.png" alt="Logo" class="logo-sm" />
               <ion-title size="small" class="m-0 fw-bold" (click)="user()">
                 Hi Chittaranjan!
               </ion-title>
-            </div>
+            </ion-item>
           </ion-col>
           
           <ion-col size="auto">
-            <div class="d-flex ion-align-items-center ion-justify-content-end gap-3">
-                <ion-icon slot="icon-only"  name="globe-outline"></ion-icon>
+            <ion-item class="d-flex ion-align-items-center ion-justify-content-end gap-3">
+                <ion-icon slot="icon-only" name="globe-outline"></ion-icon>
                 <ion-icon slot="icon-only" name="funnel-outline" (click)="filter()"></ion-icon>
                 <ion-icon slot="icon-only" name="notifications-outline"></ion-icon>
                 <ion-icon slot="icon-only" name="log-out-outline" (click)="logout()"></ion-icon>
-            </div>
+            </ion-item>
           </ion-col>
         </ion-row>
       </ion-grid>
     </ion-toolbar>
-  </div>
-
+ 
+<ion-content class="page-bg-container">
   <!-- FILE UPLOAD CARD -->
   <ion-card class="upload-card mx-3 mt-3 p-4">
 
-    <div class="text-center">
+    <p class="text-center">
       <ion-button>
         <ion-icon name="cloud-upload-outline"  class="me-2"></ion-icon>Browse File
       </ion-button>
@@ -47,7 +44,7 @@
       <ion-item lines="none" class="enter-icon">
        <ion-icon name="log-in-outline"></ion-icon>
       </ion-item>
-    </div>
+    </p>
   </ion-card>
 
   <!-- FILE PREVIEW -->
@@ -69,7 +66,7 @@
   </div> -->
 
   <!-- TABLE PREVIEW -->
-  <div class="mx-3 mt-3">
+  <ion-item lines="none" class="mx-3 mt-3">
     <h6 class="fw-bold mb-2">Data preview</h6>
 
     <table class="table table-bordered preview-table">
@@ -88,12 +85,18 @@
         </tr>
       </tbody>
     </table>
-  </div>
+  </ion-item>
 
   <!-- BUTTONS -->
-  <div class=" mx-3 d-flex gap-3 mt-3">
+  <ion-footer class="ion-no-border mx-3 d-flex mt-3">
+    <ion-row>
+      <ion-col>
         <button type="submit" class="btn fw-bold border-dark">Submit</button>
-        <button type="button" class="btn fw-bold border-dark">Reset</button>
-      </div>
+      </ion-col>
+      <ion-col>
+         <button type="button" class="btn fw-bold border-dark">Reset</button>
+      </ion-col>
+    </ion-row>   
+      </ion-footer>
 
 </ion-content>
